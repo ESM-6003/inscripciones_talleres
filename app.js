@@ -570,7 +570,7 @@ function materiaItemTemplate() {
             <option>1</option>
             <option>2</option>
             <option>3</option>
-            <option>4</option>
+            <option value="-">-</option>
           </select>
         </label>
         <label>Materia
@@ -854,11 +854,11 @@ function catalogRowTemplate(row, index, locked) {
     <tr data-row-index="${index}">
       <td>
         <select data-col="anio" ${disabled}>
-          <option value="" ${row.anio === "" ? "selected" : ""}>-</option>
+          <option value="" ${row.anio === "" ? "selected" : ""}>Seleccionar</option>
           <option value="1" ${String(row.anio) === "1" ? "selected" : ""}>1</option>
           <option value="2" ${String(row.anio) === "2" ? "selected" : ""}>2</option>
           <option value="3" ${String(row.anio) === "3" ? "selected" : ""}>3</option>
-          <option value="4" ${String(row.anio) === "4" ? "selected" : ""}>4</option>
+          <option value="-" ${String(row.anio) === "-" ? "selected" : ""}>-</option>
         </select>
       </td>
       <td><input data-col="materia" value="${escapeAttr(row.materia)}" ${disabled}></td>
